@@ -1,7 +1,8 @@
-"""Independent multi-horizon strategy, trained on train 01-24.
-Causal order-event statistics; separate executable purchase and inventory markouts.
-Models trained locally; no outside weights or model files. IOC orders and constraints.
-Fixed-path historical replay is an approximation, not the exchange simulator.
+"""Самостоятельная многогоризонтная торговая стратегия, обученная на данных Train 01–24.
+Использует каузальную статистику событий заявок и отдельные прогнозы последующей доходности исполнимых покупок и уже имеющихся позиций.
+Модели обучены локально; внешние веса и файлы моделей не использовались.
+Используются заявки IOC с соблюдением ограничений биржи.
+Воспроизведение на фиксированных исторических траекториях является приближением, а не полноценным симулятором биржи.
 """
 # Independent multi-horizon inventory policy. Forecasts are markouts in basis points.
 import re
